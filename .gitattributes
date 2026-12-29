@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.md linguist-documentation=true
+docs/** linguist-documentation=true
+tests/fixtures/** linguist-detectable=false
